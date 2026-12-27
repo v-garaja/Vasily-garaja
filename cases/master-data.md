@@ -1,23 +1,15 @@
-# AI-assisted Master Data Management / Интеллектуальная обработка мастер-данных
+# Product matching · Сопоставление товаров
 
 ## English
 
-**Challenge:** Identify new product records, match them to existing master data and prepare product attributes for analyst review.
+**Project under evaluation.** New products arrive with inconsistent descriptions. The workflow normalizes text, retrieves candidates, and uses model suggestions for classification and enrichment. Reviewers approve decisions before export. Production time savings have yet to be measured.
 
-**Approach:** Exact matching, text normalization, fuzzy candidate retrieval, full-text search, LLM-assisted classification and enrichment, human review and approval. The production-oriented project integrates analytical data sources and Excel workflows.
-
-**Expected impact:** Reduce a monthly process previously taking up to two to three weeks to an estimated one to two working days. This is a target estimate, not a verified production result.
-
-**Status:** In development and evaluation. Accuracy and production performance have not yet been independently benchmarked.
+**Independent example.** A fictional stationery catalogue illustrates a conservative rule for assigning an ID. For ambiguous records, SQLite FTS5 retrieves candidates and character trigrams rank them. A local stub demonstrates the review step without sending data to an external model. Of 8,182 rows with a known match, 7,957 include the correct item among the top three. Of all 10,000 rows, 5,478 are set aside for review. Results depend on the generated error mix.
 
 ## Русский
 
-**Задача:** идентификация новых товарных позиций, сопоставление со справочником и подготовка товарных атрибутов к экспертному утверждению.
+**Проект в стадии оценки.** Новые товары приходят под разными названиями. Система нормализует текст, подбирает кандидатов и предлагает атрибуты с помощью языковой модели. Эксперт проверяет решения до экспорта. Экономия времени в эксплуатации пока не измерена.
 
-**Решение:** точное сопоставление, нормализация текста, нечёткий и полнотекстовый поиск кандидатов, классификация и обогащение с помощью языковой модели, экспертная проверка. Проект предусматривает интеграцию с аналитическими источниками и Excel.
+**Независимый пример.** Для вымышленного справочника канцтоваров программа присваивает код при однозначном совпадении. Для спорных строк SQLite FTS5 находит кандидатов, а триграммы помогают их упорядочить. Вместо внешнего вызова используется локальная заглушка. Из 8 182 строк с известной парой правильный товар попал в первую тройку в 7 957 случаях. На проверку направлены 5 478 из всех 10 000 строк. Результат зависит от заданной смеси ошибок.
 
-**Ожидаемый эффект:** сокращение ежемесячной обработки с двух-трёх недель до одного-двух рабочих дней. Это предварительная оценка, а не подтверждённый результат эксплуатации.
-
-**Статус:** разработка и оценка. Независимые замеры точности и производительности пока не проведены.
-
-No employer data, source code or infrastructure details are included. / Данные, код и сведения о внутренней инфраструктуре работодателя не публикуются.
+*Only synthetic data was used for these metrics. Все метрики рассчитаны на синтетике.*

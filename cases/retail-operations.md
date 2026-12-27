@@ -1,23 +1,15 @@
-# Retail Operations Automation / Автоматизация адресных программ
+# Retail operations · Сбор и проверка правок
 
 ## English
 
-**Challenge:** Monthly distribution of retail visit plans to field staff, validation of changes, consolidation and exception handling.
+**Client-tested project.** A central team prepared visit plans in spreadsheets, distributed them and received corrected versions. My work covered splitting the plan, validating edits, consolidating responses and flagging exceptions. The workflow used Python, Excel, VBA and Google Apps Script. Files still needed to be collected, and some adjustments required a person.
 
-**Solution:** Modular Python workflows for splitting and merging Excel workbooks, validation, exception processing, desktop VBA and Google Apps Script support for spreadsheet-based field workflows.
-
-**Business value:** Together with workforce optimization, this process previously took the client up to two weeks per month. Automated steps can be performed in tens of minutes according to the developer's estimate. File collection and certain delivery-day adjustments remain manual. End-to-end savings have not been independently measured.
-
-**Status:** Client-tested.
+**Independent example.** Three teams count fictional stock. The reconciliation accepts 96 of 120 lines and keeps the previous values for the other 24. A new code goes into an exception log. A zero is a valid count, while a blank means the count has yet to arrive.
 
 ## Русский
 
-**Задача:** автоматизация ежемесячного формирования, разделения, проверки и объединения адресных программ полевого персонала.
+**Коммерческий проект протестирован заказчиком.** Координатор готовил адресные программы, раздавал файлы исполнителям и собирал правки. Я автоматизировал разделение таблиц, проверки и консолидацию на Python. Для работы в Excel и Google Таблицах использовал VBA и Google Apps Script. Сбор файлов и часть корректировок оставались за координатором.
 
-**Решение:** модульные инструменты на Python, проверки и обработка исключений, VBA для настольного Excel и Google Apps Script для работы с таблицами.
+**Независимый пример.** Три команды пересчитывают вымышленные товары. Из 120 позиций сверка принимает 96. Ещё по 24 она оставляет исходные значения и объясняет причину. Неизвестный код попадает в отдельный журнал. Ноль означает, что товара нет, а пустая ячейка означает, что ответ не получен.
 
-**Бизнес-эффект:** до автоматизации комплекс процессов оптимизации загрузки и формирования адресных программ занимал у заказчика до двух недель в месяц. По оценке разработчика автоматизированные операции выполняются за десятки минут; сбор файлов и часть корректировок остаются ручными. Фактическая экономия всего процесса не измерена.
-
-**Статус:** протестировано заказчиком.
-
-No client data or source code is included. / Клиентские данные и исходный код не публикуются.
+*The figures refer only to synthetic stock counts. Числа относятся только к демонстрации инвентаризации.*

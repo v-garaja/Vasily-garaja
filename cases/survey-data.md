@@ -1,21 +1,15 @@
-# Complex Survey Data Processing / Обработка сложных опросов
+# Survey processing · Обработка опросов
 
 ## English
 
-Professional experience in quantitative market research data processing using IBM SPSS Statistics.
+**Professional experience.** In IBM SPSS Statistics I restructure questionnaires with VARSTOCASES, implement routing and subgroup bases, calibrate weights by iterative proportional fitting, and prepare statistical tables and significance checks. Multiple-choice percentages require a clear respondent base.
 
-- Wide-to-long restructuring with SPSS Syntax, including VARSTOCASES.
-- Complex questionnaire routing, respondent segmentation and subgroup-specific tabulation bases.
-- Sample weighting and iterative raking for quota calibration, including multiple-response variables.
-- Statistical tabulation, cross-tabulation, significance testing and data quality checks.
+**Independent example.** In a fictional sample of 1,200 people, 816 visited a store. Only those visitors answered the question about discovery channels. The share mentioning search changes from 63.24% to 51.99% after calibration. Each visitor appears once in the denominator even if they chose several channels. A Python example reproduces the calculation and a separate SPSS syntax file illustrates reshaping.
 
 ## Русский
 
-Профессиональный опыт обработки количественных маркетинговых исследований в IBM SPSS Statistics.
+**Профессиональный опыт.** В IBM SPSS Statistics я перевожу анкеты из широкого формата в длинный через VARSTOCASES, задаю фильтры подвыборок, калибрую веса под заданные распределения, готовлю таблицы и проверяю значимость различий.
 
-- Реструктуризация массивов из широкого формата в длинный с использованием VARSTOCASES.
-- Сложная анкетная логика, сегментация респондентов и корректные базы расчёта для подвыборок.
-- Взвешивание выборок и итеративная калибровка по квотам (Raking), включая переменные множественного выбора.
-- Статистические таблицы, проверка значимости различий и контроль качества данных.
+**Независимый пример.** Из 1 200 вымышленных респондентов магазин посетили 816. Только им задали вопрос об источниках информации. После калибровки доля упомянувших поиск изменилась с 63,24% до 51,99%. В знаменателе каждый посетитель учитывается один раз, даже если выбрал несколько вариантов. Расчёт воспроизводится в Python, к нему приложен отдельный пример преобразования массива в SPSS.
 
-This case describes professional experience rather than a released software product. / Кейс описывает профессиональный опыт, а не опубликованный программный продукт.
+*This example does not report a real survey. Результаты вымышлены и служат для проверки метода.*
