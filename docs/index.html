@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbfcff">
+<title>Василий Гараджа · Аналитика данных и автоматизация</title>
+<meta name="description" content="Аналитик данных Василий Гараджа. Автоматизация отчётности, Power BI, Excel, Python, обработка опросов в SPSS и аудит товарных справочников.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vasily Garaja · Data Analytics &amp; Business Automation">
+<meta property="og:description" content="Portfolio, reproducible examples and project services in English and Russian.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 42'%3E%3Crect width='42' height='42' rx='12' fill='%23244fd5'/%3E%3Cpath d='M8 13l9 17 10-19M22 30h7l5-10' fill='none' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>*{box-sizing:border-box}
+:root{color-scheme:light;--text:#14213c;--sub:#485873;--accent:#244fd5;--deep:#112441;--line:#d5deeb;--pale:#edf3ff;--paper:#fbfcff;--muted:#f1f5fb;--teal:#026959;--measure:1220px;font-family:"Segoe UI",Inter,-apple-system,BlinkMacSystemFont,Arial,sans-serif;background:var(--paper);color:var(--text);font-size:100%;font-synthesis:none}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,summary{font:inherit;color:inherit;cursor:pointer}
+button{border:0;background:transparent;padding:0}
+svg{display:block;max-width:100%}
+h1,h2,h3,p,ul,figure,dl,dd{margin:0}
+h1,h2,h3{line-height:1.08;letter-spacing:-.043em;font-weight:625}
+p{color:var(--sub)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c16c15;outline-offset:5px}
+.wrap{width:min(calc(100% - 112px),var(--measure));margin-inline:auto}
+.skip{position:absolute;left:8px;top:-100px;background:white;padding:10px 18px;z-index:10}
+.skip:focus{top:8px}
+.top{position:sticky;top:0;z-index:5;background:rgba(251,252,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}
+.topbar,.brand,.nav,.utilities,.languages,.hero-actions,.plot-top,.plot-toggle,.plot-legend,.statusline,.links,.case-meta,.footrow{display:flex;align-items:center}
+.topbar,.plot-top,.footrow{justify-content:space-between}
+.topbar{min-height:80px;gap:26px}
+.brand{font-size:1.16rem;font-weight:680;letter-spacing:-.035em;white-space:nowrap;gap:12px}
+.brand svg{width:37px;flex-shrink:0}
+.nav{gap:clamp(21px,2.7vw,45px);font-size:.98rem;font-weight:530;line-height:1.4;margin-left:auto}
+.nav a:hover,.textlink:hover,.brand:hover{color:var(--accent)}
+.utilities{gap:22px}
+.languages{gap:12px;padding-left:22px;border-left:1px solid var(--line)}
+.languages button{font-weight:550;font-size:.92rem;color:var(--sub);padding:4px 0;border-bottom:2px solid transparent}
+.languages [aria-pressed=true]{color:var(--accent);border-bottom-color:currentColor}
+.menu{display:none}
+.hero{padding-block:clamp(62px,7vw,112px) clamp(70px,8vw,130px);display:grid;grid-template-columns:1.01fr 1fr;gap:clamp(36px,4.6vw,78px);align-items:center}
+.copy{display:flex;flex-direction:column;align-items:flex-start}
+.eyebrow{font-weight:650;font-size:.88rem;color:var(--accent);letter-spacing:.085em;text-transform:uppercase;line-height:1.45}
+.copy .eyebrow{letter-spacing:.06em;text-transform:none;font-weight:600;line-height:1.5}
+h1{font-size:clamp(3.2rem,5.08vw,4.85rem);line-height:1.015;letter-spacing:-.062em;margin:26px 0}
+h1 span,h1 em{display:block}
+h1 em,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-style:italic;letter-spacing:-.058em;color:var(--accent)}
+h1 em{font-size:.98em;line-height:1.17}
+.lead{font-size:clamp(1.09rem,1.4vw,1.26rem);max-width:48ch;line-height:1.57}
+.hero-actions{flex-wrap:wrap;gap:20px 30px;margin-top:31px}
+.action,.textlink,.links a{font-weight:600;font-size:1rem}
+.action{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 23px;border-radius:8px;background:var(--accent);color:white;transition:background .16s}
+.action:hover{background:#173fae}
+.textlink,.links a{border-bottom:1px solid currentColor;line-height:1.55}
+.statusline{gap:9px 16px;flex-wrap:wrap;color:var(--sub);font-size:.95rem;margin-top:26px}
+.statusline span+span{border-left:1px solid var(--line);padding-left:16px}
+.plot{padding:clamp(22px,2.4vw,36px);background:#eaf1ff;position:relative;border-radius:22px;min-width:0}
+.plot-top{gap:12px;flex-wrap:wrap}
+.plot-kicker{display:flex;align-items:center;gap:9px;font-size:.91rem;color:#355078;font-weight:620;letter-spacing:.02em}
+.plot-kicker:before{content:"";width:20px;height:10px;background:repeating-linear-gradient(115deg,var(--accent) 0 3px,transparent 3px 6px)}
+.plot-toggle{padding:4px;background:#d7e3fa;border-radius:9px}
+.plot-toggle button{font-size:.93rem;font-weight:600;padding:7px 16px;border-radius:6px;min-width:61px;color:#425875}
+.plot-toggle [aria-pressed=true]{background:white;color:var(--accent);box-shadow:0 2px 6px #21397318}
+.stat{display:flex;align-items:baseline;gap:13px;margin:18px 0 0;flex-wrap:wrap}
+.stat strong{font:600 clamp(2.8rem,4.5vw,4.2rem)/1.07 "Segoe UI",Arial,sans-serif;letter-spacing:-.066em;font-variant-numeric:tabular-nums}
+.stat span{color:#3f5576;font-size:1.03rem;font-weight:520}
+.plot-title{margin:13px 0 0;color:#3b5174;font-size:.89rem}
+.chart{display:grid;grid-template-columns:35px 1fr;gap:9px;margin:23px 0 0}
+.scale,.bars{height:clamp(158px,14vw,211px);position:relative}
+.scale .tick,.baseline{position:absolute;inset-inline:0}
+.scale .tick{font-size:.81rem;line-height:1.1;text-align:right;transform:translateY(50%);color:#556987;font-variant-numeric:tabular-nums}
+.baseline{border-top:1px solid #c5d3eb}
+.baseline.ref{border-top:1px dashed #516482;z-index:1;pointer-events:none}
+.band{position:absolute;left:0;right:0;bottom:60%;height:13.33333%;background:#c9dcee}
+.columns{display:grid;grid-template-columns:repeat(8,1fr);height:100%;position:relative;z-index:2}
+.col{position:relative;display:flex;align-items:flex-end;justify-content:center;min-width:0}
+.rod{position:relative;width:min(66%,40px);border-radius:5px 5px 0 0;background:var(--accent);height:var(--after);transition:height .46s cubic-bezier(.27,.75,.32,1),background .25s}
+.plot[data-state=before] .rod{height:var(--before)}
+.col.out .rod,.sample.out{background:repeating-linear-gradient(135deg,#96a9cd 0 5px,#758cb7 5px 8px)}
+.value,.route{position:absolute;font-size:.88rem;font-weight:620;line-height:1.15;left:50%;transform:translateX(-50%);font-variant-numeric:tabular-nums}
+.value{bottom:calc(100% + 6px);color:#16325a}
+.route{bottom:-25px;color:#466084;font-weight:500}
+.plot-legend{gap:11px 18px;flex-wrap:wrap;color:#3c5479;font-size:.86rem;line-height:1.3;margin:42px 0 16px}
+.plot-legend>span{display:inline-flex;gap:7px;align-items:center}
+.sample{display:inline-block;width:12px;height:12px;background:var(--accent);border-radius:2px}
+.explain{color:#304a70;border-top:1px solid #c4d3ee;padding-top:14px;font-size:.94rem;line-height:1.45;min-height:3.85em}
+.zone{padding-block:clamp(65px,7.5vw,112px);border-top:1px solid var(--line)}
+.section-head{display:grid;grid-template-columns:1.03fr 1fr;gap:42px;align-items:end;margin-bottom:43px}
+h2{font-size:clamp(2.35rem,4.2vw,3.8rem);letter-spacing:-.058em}
+.section-head h2,.profile h2,.reach h2{margin-top:12px}
+.section-head p,.profile>div>p,.reach p{font-size:1.12rem;line-height:1.59;max-width:52ch}
+.case-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,75px)}
+.case{border-top:1px solid var(--line);padding:30px 0 38px;display:flex;align-items:flex-start;flex-direction:column}
+.case-meta{gap:16px;justify-content:space-between;width:100%;margin-bottom:20px}
+.case-meta svg{width:103px;height:55px;flex:none}
+.case-meta span{font-size:.91rem;color:#425b7e;font-weight:600;line-height:1.42}
+h3{font-size:clamp(1.55rem,2.4vw,2.1rem);letter-spacing:-.037em;line-height:1.18}
+.case p{margin-top:13px;font-size:1.05rem}
+.case .outcome{color:var(--text);padding-left:15px;border-left:3px solid #8eaff7;margin-bottom:24px}
+.links{gap:15px 25px;flex-wrap:wrap;margin-top:auto}
+.links a{color:var(--accent)}
+.links a:hover{color:var(--text)}
+.flow{display:grid;grid-template-columns:.75fr 1.3fr;gap:45px;padding:38px 42px;align-items:center;background:var(--deep);color:white;border-radius:18px;margin-top:12px}
+.flow h3{font-size:1.65rem;line-height:1.25}
+.flow p{color:#d2ddf2;font-size:1rem;margin-top:10px}
+.flow figcaption{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:11px;font-size:.94rem;font-weight:560;text-align:center;line-height:1.33}
+.flow svg{width:100%;max-height:111px}
+.services{background:var(--muted)}
+.service-head,.service summary{display:grid;grid-template-columns:minmax(0,1fr) minmax(128px,18%) minmax(100px,14%) 26px;gap:21px;align-items:center}
+.service-head{font-size:.91rem;font-weight:600;color:var(--sub);margin-bottom:13px}
+.service{border-top:1px solid #cbd6e5}
+.service:last-child{border-bottom:1px solid #cbd6e5}
+.service summary{padding:21px 0;list-style:none}
+.service summary::-webkit-details-marker{display:none}
+.service summary span:first-child{font-size:clamp(1.06rem,1.7vw,1.35rem);font-weight:560;letter-spacing:-.025em;line-height:1.3}
+.service summary span:nth-child(2){font-weight:600;font-variant-numeric:tabular-nums}
+.service summary span:nth-child(3){color:var(--sub)}
+.service summary:hover span:first-child,.service[open] summary span:first-child{color:var(--accent)}
+.service summary:after{content:"+";font:400 1.65rem/1 "Segoe UI",sans-serif;text-align:center;color:var(--accent)}
+.service[open] summary:after{content:"−"}
+.service p{padding:0 8px 22px 0;max-width:77ch}
+.smallprint{margin-top:24px;color:var(--sub);font-size:.95rem;max-width:83ch}
+.profile{display:grid;grid-template-columns:.9fr 1fr;gap:clamp(52px,8vw,120px)}
+.profile h2{margin-bottom:25px}
+.profile h3{font-size:1.48rem}
+.profile .skills{margin-top:30px}
+.skills dt,.history dt,.degree dt{font-weight:640;line-height:1.45;color:var(--text);font-size:1.08rem}
+.skills dd,.history dd,.degree dd{color:var(--sub);margin:5px 0 18px}
+.history,.degree{margin-top:16px}
+.history>div,.degree>div{border-top:1px solid var(--line);padding:16px 0 4px}
+.history dt,.degree dt{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px;flex-wrap:wrap}
+.history .time,.degree .time{font-weight:500;white-space:nowrap;font-size:.88rem;color:#536683}
+.history dd span{display:block}
+.history dd span+span{margin-top:5px}
+.study{margin-top:25px}
+.reach{background:#e3edff;padding:clamp(62px,7vw,100px) 0}
+.contactgrid{display:grid;grid-template-columns:1fr .95fr;gap:64px;align-items:center}
+.reach h2{margin-bottom:20px}
+.reach p{color:#344d70}
+.contact-note{border-left:2px solid #7394d9;padding-left:27px}
+.contact-note .hero-actions{margin-top:22px}
+.footrow{gap:16px;padding:28px 0;flex-wrap:wrap}
+.footrow p,.footrow a{font-size:.96rem}
+.footrow a{color:var(--accent);font-weight:600}
+@media(min-width:1180px){.hero{min-height:min(785px,calc(100svh - 81px))}}
+@media(max-width:1100px){
+  .wrap{width:calc(100% - 72px)}
+  .topbar{gap:19px}.nav{gap:21px}.hero{gap:28px;grid-template-columns:1fr 1.1fr}
+  .plot{padding:23px}.plot-toggle button{padding:7px 12px}.plot-kicker{font-size:.86rem}
+  h1{font-size:clamp(2.85rem,5.15vw,3.6rem)}
+  .flow{gap:26px;padding:32px}.service-head,.service summary{grid-template-columns:minmax(0,1fr) 140px 110px 24px}
+  .statusline{gap:8px 12px}.statusline span+span{padding-left:12px}
+}
+@media(max-width:935px){
+  .topbar{min-height:68px}.brand{font-size:1.1rem}.brand svg{width:32px}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;padding:8px 36px 22px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 16px 22px #1227460d}
+  .nav.open{display:grid;gap:0}.nav a{font-size:1.1rem;padding:13px 0;border-top:1px solid var(--line)}
+  .languages{border:0;padding:0}.menu{display:grid;gap:5px;width:40px;height:40px;place-content:center}
+  .menu i{display:block;width:23px;height:2px;background:var(--text);transition:transform .15s}
+  .menu[aria-expanded=true] i:first-child{transform:translateY(3.5px) rotate(45deg)}
+  .menu[aria-expanded=true] i:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+  .hero{grid-template-columns:1fr;gap:42px;padding-block:60px 75px}
+  .copy{max-width:730px}.copy .lead{max-width:61ch}
+  h1{font-size:clamp(3.6rem,8vw,5.3rem);margin-block:18px 23px}
+  .plot{padding:29px 35px}.plot-toggle button{padding:7px 20px}
+  .stat strong{font-size:3.8rem}.bars,.scale{height:196px}.chart{margin-top:25px}
+  .explain{min-height:0}.section-head{grid-template-columns:1fr;gap:15px}
+  .section-head p{max-width:65ch}.case-meta{align-items:flex-start}
+  .flow,.profile,.contactgrid{grid-template-columns:1fr;gap:38px}
+  .flow{gap:28px}.flow p{max-width:60ch}.flow figure{max-width:640px;margin:auto;width:100%}
+  .profile>div>p{max-width:62ch}.profile .skills{columns:2;column-gap:35px}
+  .skills>div{break-inside:avoid}
+}
+@media(max-width:650px){
+  .wrap{width:calc(100% - 40px)}.nav{padding-inline:20px}.topbar{gap:9px;min-height:62px}
+  .brand{gap:8px;font-size:1.02rem}.brand svg{width:29px}.utilities{gap:9px}.languages{gap:8px}
+  .languages button{font-size:.87rem}.menu{width:32px}.menu i{width:21px}
+  .hero{padding-block:42px 56px;gap:34px}.eyebrow,.copy .eyebrow{letter-spacing:.015em;font-size:.87rem}
+  h1{font-size:clamp(2.42rem,9.85vw,4rem);line-height:1.05;letter-spacing:-.056em;margin:17px 0 20px}
+  h1 em{letter-spacing:-.055em;font-size:.97em}
+  .lead,.section-head p,.profile>div>p,.reach p{font-size:1.055rem}
+  .hero-actions{gap:15px 19px;margin-top:24px}.action{min-height:49px;padding:11px 18px}
+  .statusline{margin-top:21px;font-size:.91rem;gap:6px 12px}
+  .plot{padding:20px 17px;border-radius:15px}.plot-top{gap:12px}
+  .plot-kicker{font-size:.84rem;gap:7px}.plot-toggle button{padding:6px 11px;min-width:47px;font-size:.88rem}
+  .stat{gap:8px 13px;margin-top:15px}.stat strong{font-size:2.74rem}.stat span{font-size:.95rem}
+  .plot-title{font-size:.87rem}.chart{grid-template-columns:25px 1fr;gap:5px}
+  .scale,.bars{height:148px}.scale .tick,.value,.route{font-size:.78rem}
+  .rod{width:65%;border-radius:3px 3px 0 0}.plot-legend{font-size:.84rem;gap:9px 13px}
+  .explain{font-size:.92rem}.section-head{margin-bottom:30px}
+  .case-grid{grid-template-columns:1fr}.case{padding:23px 0 29px}.case-meta{align-items:center;margin-bottom:14px}
+  .case-meta svg{width:90px;height:46px}.case p{font-size:1rem}
+  .flow{padding:24px 18px}.flow figcaption{font-size:.87rem;gap:5px}.flow h3{font-size:1.45rem}
+  .service-head{display:none}.service summary{grid-template-columns:auto 1fr 25px;gap:9px 16px;padding:18px 0}
+  .service summary span:first-child{grid-column:1/3;grid-row:1}
+  .service summary span:nth-child(2),.service summary span:nth-child(3){font-size:.97rem}
+  .service summary:after{grid-column:3;grid-row:1/3}
+  .profile .skills{columns:1}.contact-note{padding-left:18px}
+}
+@media(max-width:375px){.wrap{width:calc(100% - 32px)}.brand{font-size:.96rem}.brand svg{width:26px}.hero-actions{column-gap:15px}.action,.textlink{font-size:.96rem}.plot-kicker:before{display:none}.plot{padding-inline:13px}.plot-toggle button{min-width:44px;padding-inline:8px}.statusline span+span{padding-left:0;border-left:none}.stat span{font-size:.91rem}.value{font-size:.75rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+@media print{.top{position:static}.nav,.languages,.menu,.hero-actions,.plot-toggle,.skip{display:none}.hero{min-height:0}.plot,.flow{print-color-adjust:exact}.zone,.hero,.reach{padding-block:25px}.case,.service,.flow,.plot{break-inside:avoid}.wrap{width:94%}}</style>
+</head>
+<body id="top">
+<a href="#main" class="skip" data-en="Skip to content">Перейти к содержанию</a>
+<header class="top">
+<div class="wrap topbar">
+<a class="brand" href="#top"><svg viewBox="0 0 42 42" width="42" height="42" fill="none" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#244fd5"/><path d="M8 13l9 17 10-19M22 30h7l5-10" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span  data-en="Vasily Garaja">Василий Гараджа</span></a>
+<nav class="nav" id="nav" aria-label="Навигация" data-label="Navigation"><a href="#projects" class="" data-en="Projects">Проекты</a><a href="#services" class="" data-en="Services">Услуги</a><a href="#about" class="" data-en="About">Обо мне</a><a href="#contact" class="" data-en="Contact">Контакты</a></nav>
+<div class="utilities">
+<div class="languages" role="group" aria-label="Язык" data-label="Language">
+<button type="button" lang="ru" aria-label="Русский" data-lang="ru" aria-pressed="true">RU</button>
+<button type="button" lang="en" aria-label="English" data-lang="en" aria-pressed="false">EN</button>
+</div>
+<button type="button" class="menu" aria-label="Меню" data-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="headline">
+<div class="copy">
+<p class="eyebrow" data-en="Vasily Garaja · Data Analyst">Василий Гараджа · Аналитик данных</p>
+<h1 id="headline"><span  data-en="Data analytics">Аналитика данных</span><em  data-en="&amp; automation">и автоматизация</em></h1>
+<p class="lead" data-en="I help teams consolidate reports, match products and analyze surveys. We agree on how to check the results, then I automate the process and document it for your team.">Помогаю командам собирать отчёты, сопоставлять товары и обрабатывать опросы. Вместе определяем, как проверить результат. Затем я автоматизирую расчёт и передаю его с инструкцией.</p>
+<div class="hero-actions"><a href="#projects" class="action" data-en="View projects">Смотреть проекты</a><a href="#services" class="textlink" data-en="Services and rates">Услуги и цены</a></div>
+<div class="statusline"><span  data-en="Remote · up to 20 h/week">Удалённо до 20 ч в неделю</span><span  data-en="Calls by arrangement">Созвоны по договорённости</span></div>
+</div>
+<figure class="plot" data-state="after" aria-labelledby="chart-title">
+<div class="plot-top"><span class="plot-kicker" data-en="Synthetic data">Искусственные данные</span>
+<div class="plot-toggle" role="group" aria-label="План визитов" data-label="Visit plan">
+<button type="button" data-mode="before" aria-pressed="false" data-en="Before">До</button>
+<button type="button" data-mode="after" aria-pressed="true" data-en="After">После</button>
+</div></div>
+<div class="stat" aria-live="polite" aria-atomic="true"><strong id="score">6 из 8</strong><span  data-en="routes in range">маршрутов в норме</span></div>
+<p class="plot-title" id="chart-title" data-en="Minutes per route">Нагрузка на маршрут, мин</p>
+<div class="chart">
+<div class="scale" aria-hidden="true"><span class="tick" style="bottom:0%">0</span><span class="tick" style="bottom:33.33333333333333%">180</span><span class="tick" style="bottom:66.66666666666666%">360</span><span class="tick" style="bottom:100%">540</span></div>
+<div class="bars"><div class="band"></div>
+<div class="baseline" style="bottom:0%"></div><div class="baseline" style="bottom:33.33333333333333%"></div><div class="baseline ref" style="bottom:66.66666666666666%"></div><div class="baseline" style="bottom:100%"></div>
+<div class="columns"><div class="col" data-before="480" data-after="360"><div class="rod" style="--before:88.88888888888889%;--after:66.66666666666666%"><span class="value">360</span></div><span class="route">R1</span></div><div class="col" data-before="240" data-after="360"><div class="rod" style="--before:44.44444444444444%;--after:66.66666666666666%"><span class="value">360</span></div><span class="route">R2</span></div><div class="col" data-before="390" data-after="390"><div class="rod" style="--before:72.22222222222221%;--after:72.22222222222221%"><span class="value">390</span></div><span class="route">R3</span></div><div class="col" data-before="330" data-after="330"><div class="rod" style="--before:61.111111111111114%;--after:61.111111111111114%"><span class="value">330</span></div><span class="route">R4</span></div><div class="col" data-before="450" data-after="360"><div class="rod" style="--before:83.33333333333334%;--after:66.66666666666666%"><span class="value">360</span></div><span class="route">R5</span></div><div class="col" data-before="270" data-after="360"><div class="rod" style="--before:50%;--after:66.66666666666666%"><span class="value">360</span></div><span class="route">R6</span></div><div class="col out" data-before="420" data-after="420"><div class="rod" style="--before:77.77777777777779%;--after:77.77777777777779%"><span class="value">420</span></div><span class="route">R7</span></div><div class="col out" data-before="300" data-after="300"><div class="rod" style="--before:55.55555555555556%;--after:55.55555555555556%"><span class="value">300</span></div><span class="route">R8</span></div></div>
+</div>
+</div>
+<div class="plot-legend"><span><i class="sample"></i><span  data-en="324–396 min">324–396 мин</span></span><span><i class="sample out"></i><span  data-en="Outside range">Вне диапазона</span></span></div>
+<figcaption class="explain" id="explain" aria-live="polite">После двух переносов все 20 визитов сохранены. R7 и R8 требуют проверки из-за закреплённого визита.</figcaption>
+</figure>
+</section>
+<section class="zone" id="projects" aria-labelledby="projects-title">
+<div class="wrap">
+<div class="section-head">
+<div><div class="eyebrow" data-en="Portfolio">Портфолио</div><h2 id="projects-title" data-en="Projects and outcomes">Проекты и результаты</h2></div>
+<p  data-en="Each case study has a separate demonstration I wrote from scratch. All figures below come from synthetic data. You can reproduce the calculations locally.">К каждому кейсу я написал отдельную демонстрацию. Все численные результаты ниже получены на вымышленных данных. Расчёты можно повторить локально.</p>
+</div>
+<div class="case-grid"><article class="case"><div class="case-meta"><span  data-en="Client-tested project">Проект протестирован заказчиком</span><svg viewBox="0 0 110 56" aria-hidden="true"><g fill="#b9cdfa"><rect x="3" y="12" width="12" height="39" rx="2"/><rect x="20" y="32" width="12" height="19" rx="2"/><rect x="37" y="16" width="12" height="35" rx="2"/></g><g fill="#244fd5"><rect x="61" y="20" width="12" height="31" rx="2"/><rect x="78" y="20" width="12" height="31" rx="2"/><rect x="95" y="20" width="12" height="31" rx="2"/></g><path d="M0 20H109" stroke="#43567a" stroke-dasharray="3 4"/></svg></div><h3  data-en="Field team scheduling">Планирование работы команды</h3><p  data-en="In the client project, I calculated workloads by route and proposed changes to visit frequency and duration.">В коммерческом проекте я рассчитывал нагрузку по маршрутам и предлагал изменения частоты и длительности визитов.</p><p class="outcome" data-en="The demo moves two visits between routes. Six of eight routes are now in range, with all 2,880 minutes of work preserved.">В демо я перенёс два визита между маршрутами. Теперь в диапазоне шесть маршрутов из восьми. Все 2 880 минут работы сохранены.</p><div class="links"><a href="https://github.com/v-garaja/Vasily-garaja/blob/main/cases/workforce.md" class="" data-en="Case study">Описание кейса</a><a href="https://github.com/v-garaja/Vasily-garaja/tree/main/demos/workforce" class="" data-en="Code and data">Код и данные</a></div></article>
+<article class="case"><div class="case-meta"><span  data-en="Client-tested project">Проект протестирован заказчиком</span><svg viewBox="0 0 110 56" aria-hidden="true"><g stroke="#426ad8" stroke-width="2.8" fill="none"><path d="M5 8h46m-46 17h46m-46 17h46" stroke-linecap="round"/><circle cx="81" cy="25" r="20" fill="#e1edff" stroke="none"/><path d="M70 25l8 7 14-16" stroke-linecap="round" stroke-linejoin="round"/></g></svg></div><h3  data-en="Consolidating field updates">Сбор и проверка правок</h3><p  data-en="I automated the distribution and collection of store visit plans. Coordinators can see which edits to accept and where changes conflict.">Я автоматизировал выдачу и сбор адресных программ. Координатор видит, какие правки можно принять и где возник конфликт.</p><p class="outcome" data-en="In the stock count demo, 96 of 120 updates pass validation. The other 24 keep their previous counts pending review.">В демо инвентаризации принято 96 из 120 позиций. Для остальных 24 сохранены прежние остатки до проверки.</p><div class="links"><a href="https://github.com/v-garaja/Vasily-garaja/blob/main/cases/retail-operations.md" class="" data-en="Case study">Описание кейса</a><a href="https://github.com/v-garaja/Vasily-garaja/tree/main/demos/retail_operations" class="" data-en="Code and data">Код и данные</a></div></article>
+<article class="case"><div class="case-meta"><span  data-en="Under evaluation">Разработка и оценка</span><svg viewBox="0 0 110 56" aria-hidden="true"><g stroke="#9ebdf6" stroke-width="2.5"><path d="M17 27L57 8M17 27h39M17 27l40 19M57 8L95 27M57 46L95 27"/></g><path d="M17 27h78" stroke="#2555cb" stroke-width="3"/><g fill="#244fd5"><circle cx="17" cy="27" r="8"/><circle cx="57" cy="27" r="6"/><circle cx="95" cy="27" r="9"/></g><g fill="#b2c8f7"><circle cx="57" cy="8" r="6"/><circle cx="57" cy="46" r="6"/></g></svg></div><h3  data-en="Product matching">Сопоставление товаров</h3><p  data-en="My current project combines text search with language model suggestions. A reviewer approves uncertain matches.">В рабочем проекте я объединяю поиск по названию с подсказками языковой модели. Спорные совпадения утверждает эксперт.</p><p class="outcome" data-en="In the demo, the correct product appears in the top three for 7,957 of 8,182 rows with a known match. A local stub stands in for the model.">В демо правильный товар попал в первую тройку для 7 957 из 8 182 строк с известным совпадением. Модель заменена локальной заглушкой.</p><div class="links"><a href="https://github.com/v-garaja/Vasily-garaja/blob/main/cases/master-data.md" class="" data-en="Case study">Описание кейса</a><a href="https://github.com/v-garaja/Vasily-garaja/tree/main/demos/master_data" class="" data-en="Code and data">Код и данные</a></div></article>
+<article class="case"><div class="case-meta"><span  data-en="Professional experience">Профессиональный опыт</span><svg viewBox="0 0 110 56" aria-hidden="true"><g stroke-linecap="round" stroke-width="9"><path d="M7 12h92M7 28h92M7 44h92" stroke="#dbe7fd"/><path d="M7 12h69M7 28h45M7 44h56" stroke="#244fd5"/></g></svg></div><h3  data-en="Survey weighting">Взвешивание опросов</h3><p  data-en="In SPSS I defined subgroups and calibrated weights. For multiple-response questions, I checked who belonged in the denominator.">В SPSS я настраивал логику подвыборок и калибровал веса. Для вопросов с несколькими ответами отдельно проверял базу расчёта.</p><p class="outcome" data-en="In the demo, 816 people visited a store. Search was mentioned by 63.24% of visitors before weighting and 51.99% after. The weights changed.">В демо 816 человек посетили магазин. До взвешивания поиск указали 63,24% посетителей, после — 51,99%. Изменились веса ответов.</p><div class="links"><a href="https://github.com/v-garaja/Vasily-garaja/blob/main/cases/survey-data.md" class="" data-en="Case study">Описание кейса</a><a href="https://github.com/v-garaja/Vasily-garaja/tree/main/demos/survey_processing" class="" data-en="Code and data">Код и данные</a></div></article></div>
+<div class="flow">
+<div><h3  data-en="How to check a merge">Как проверить сборку</h3><p  data-en="In the inventory example, conflicting counts leave the previous quantity intact. Both responses stay in the review log.">Пример из инвентаризации. Если две команды прислали разные числа, предыдущее значение сохраняется. Оба ответа остаются в журнале.</p></div>
+<figure>
+<svg viewBox="0 0 630 110" role="img" aria-label="Разделение исходного реестра, валидация и контроль исключений" data-label="Split the master file, validate responses and retain exceptions" fill="none">
+<g stroke="#7ea2ed" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M151 55h52q12 0 12-12V28q0-12 12-12h37M151 55h113M151 55h52q12 0 12 12v13q0 12 12 12h37"/>
+<path d="M365 16h36q13 0 13 13v13q0 13 13 13h53M365 55h113M365 92h36q13 0 13-13V68q0-13 13-13h53"/>
+</g>
+<rect x="56" y="8" width="94" height="94" rx="12" fill="#e9f1ff"/>
+<g stroke="#4772d9" stroke-width="5" stroke-linecap="round"><path d="M76 31h52m-52 16h27m-27 16h52m-52 16h38"/></g>
+<g fill="#3265e3"><rect x="264" y="3" width="101" height="26" rx="6"/><rect x="264" y="42" width="101" height="26" rx="6"/><rect x="264" y="79" width="101" height="26" rx="6"/></g>
+<g stroke="#edf4ff" stroke-width="3" stroke-linecap="round"><path d="M280 16h37m-37 39h37m-37 37h37"/><path d="M337 16l5 4 8-9m-13 81 5 4 8-9"/></g>
+<circle cx="344" cy="55" r="5" fill="#ffca7c"/>
+<rect x="480" y="9" width="92" height="92" rx="12" fill="#e9f1ff"/>
+<path d="M500 34h25m-25 16h37m-37 16h23m-23 16h46" stroke="#4772d9" stroke-width="5" stroke-linecap="round"/>
+<circle cx="562" cy="29" r="19" fill="#ffc36d" stroke="#112441" stroke-width="4"/>
+<path d="M562 21v9m0 7v.1" stroke="#112441" stroke-width="4" stroke-linecap="round"/>
+</svg>
+<figcaption><span  data-en="Master file">Реестр</span><span  data-en="Validate counts">Сверка ответов</span><span  data-en="Result and log">Итог и ошибки</span></figcaption></figure>
+</div></div></section>
+<section class="zone services" id="services" aria-labelledby="service-title">
+<div class="wrap">
+<div class="section-head"><div><div class="eyebrow" data-en="Project work">Проектная работа</div><h2 id="service-title" data-en="Services and rates">Услуги и цены</h2></div>
+<p  data-en="Expand a service to see its starting scope. Before we begin, we’ll agree on an input example, the expected result and a delivery date.">Раскройте услугу, чтобы посмотреть базовый объём. Перед заказом сверим пример входных данных, ожидаемый результат и дату сдачи.</p></div>
+<div class="service-head" aria-hidden="true"><span  data-en="Service">Задача</span><span  data-en="Starting price">Стоимость</span><span  data-en="Timeline">Срок</span></div>
+<div class="service-list"><details class="service"><summary><span  data-en="Excel and Google Sheets">Excel и Google Sheets</span><span  data-en="RUB 10,000+">от 10 000 ₽</span><span  data-en="5 days">5 дней</span></summary><p  data-en="I’ll combine up to three files of one format in your chosen spreadsheet tool. You get two checks, a consolidated table and instructions.">Объединю до трёх файлов одного формата в одной выбранной среде. Настрою две проверки и передам итоговую таблицу с инструкцией.</p></details>
+<details class="service"><summary><span  data-en="Python data processing">Обработка выгрузок на Python</span><span  data-en="RUB 15,000+">от 15 000 ₽</span><span  data-en="7 days">7 дней</span></summary><p  data-en="I’ll write a script for one input format with key validation and up to three transformations. It includes a test example and a run guide.">Подготовлю скрипт для одного формата данных с проверкой ключей и тремя преобразованиями. В комплекте будут тестовый пример и инструкция.</p></details>
+<details class="service"><summary><span  data-en="Survey processing in SPSS">Обработка опросов в SPSS</span><span  data-en="RUB 15,000+">от 15 000 ₽</span><span  data-en="7 days">7 дней</span></summary><p  data-en="I’ll check respondent bases and tabulate up to ten closed questions with one breakdown. SPSS syntax is included. Weighting is scoped separately.">Проверю базы и подготовлю таблицы для десяти закрытых вопросов в одном разрезе. Передам SPSS Syntax. Расчёт весов оценю отдельно.</p></details>
+<details class="service"><summary><span  data-en="Recurring reports">Регулярная отчётность</span><span  data-en="RUB 20,000+">от 20 000 ₽</span><span  data-en="9 days">9 дней</span></summary><p  data-en="I’ll build one refreshable reporting sheet from one source and reconcile up to five metrics against a reference period.">Настрою обновление одного отчётного листа из одного источника. Сверю до пяти показателей за контрольный период.</p></details>
+<details class="service"><summary><span  data-en="Power BI reporting">Отчётность в Power BI</span><span  data-en="RUB 25,000+">от 25 000 ₽</span><span  data-en="11 days">11 дней</span></summary><p  data-en="I’ll build a one-page report from one table with up to two filters and five metrics. You get the PBIX file and reference calculations.">Соберу страницу отчёта по одной таблице с двумя фильтрами и пятью показателями. Передам файл PBIX и контрольные расчёты.</p></details>
+<details class="service"><summary><span  data-en="Master data audit and cleanup">Аудит и очистка справочника</span><span  data-en="RUB 25,000+">от 25 000 ₽</span><span  data-en="11 days">11 дней</span></summary><p  data-en="I’ll review up to 5,000 rows and three fields. I’ll flag exact duplicates after normalization, keep original IDs and document the rules.">Проверю до 5 000 строк и трёх полей. Найду точные дубли после нормализации, сохраню исходные коды и опишу правила.</p></details>
+<details class="service"><summary><span  data-en="REST API or SQL integration">Интеграция REST API или SQL</span><span  data-en="RUB 30,000+">от 30 000 ₽</span><span  data-en="14 days">14 дней</span></summary><p  data-en="I’ll set up one API endpoint or SQL query for a chosen date range, export to CSV and test key integrity and repeat runs.">Настрою один метод API или одну SQL-выборку за выбранный период с выгрузкой в CSV. Проверю ключи и повторный запуск.</p></details>
+<details class="service"><summary><span  data-en="AI classification pilot">Пилот классификации с ИИ</span><span  data-en="RUB 40,000+">от 40 000 ₽</span><span  data-en="17 days">17 дней</span></summary><p  data-en="I’ll compare a rules baseline and one agreed model on labeled data, with up to five categories and 200 examples. Model access fees are separate.">Сравню правила и одну согласованную модель на размеченных данных. До пяти категорий и 200 примеров. Доступ к модели оплачивается отдельно.</p></details>
+<details class="service"><summary><span  data-en="End-to-end workflow automation">Автоматизация рабочего процесса</span><span  data-en="RUB 60,000+">от 60 000 ₽</span><span  data-en="26 days">26 дней</span></summary><p  data-en="I’ll automate file distribution and consolidation using one template, with up to five file sets and five validation rules.">Автоматизирую разделение и сборку рабочих файлов по одному шаблону. В базовом объёме до пяти комплектов и пяти проверок.</p></details></div>
+<p class="smallprint" data-en="Prices are in Russian rubles. Timelines are estimates in calendar days. Each starting scope includes a worked example and instructions.">Цены указаны в рублях. Сроки ориентировочные, в календарных днях. В стоимость базового объёма входят контрольный пример и инструкция по работе.</p>
+</div></section><section class="zone" id="about" aria-labelledby="about-title">
+<div class="wrap profile">
+<div>
+<div class="eyebrow" data-en="About me">Обо мне</div><h2 id="about-title" data-en="Vasily Garaja">Василий Гараджа</h2>
+<p  data-en="I started in market research. In a survey, a percentage only makes sense if you know who was counted. In retail, I ask which products are included and when inventory was measured. These questions shape the reports I build.">Я пришёл в аналитику из маркетинговых исследований. В опросе важно знать, кого включили в расчёт доли. В рознице — какие товары попали в итог и на какую дату сняты остатки. С этих вопросов я начинаю работу над отчётом.</p>
+<dl class="skills"><div><dt  data-en="Survey statistics">Опросы и статистика</dt><dd  data-en="IBM SPSS Statistics, Syntax and macros. I handle survey routing, weighting, tabulation and significance tests independently.">IBM SPSS Statistics, Syntax и макросы. Самостоятельно работаю с логикой анкет, весами, табуляцией и проверкой значимости.</dd></div><div><dt  data-en="Data and reporting">Данные и отчётность</dt><dd  data-en="I use Excel, Power Query, Power BI, SQL Server and PostgreSQL. I work with Python and pandas to process exports.">Использую Excel, Power Query, Power BI, SQL Server и PostgreSQL. Для обработки выгрузок применяю Python и pandas.</dd></div><div><dt  data-en="AI-assisted development">Разработка с помощью ИИ</dt><dd  data-en="I use AI to assist with development and debugging. I define the requirements, validate the code against worked examples and help the team adopt the solution.">Использую ИИ при разработке и отладке. Сам формулирую требования, проверяю код на контрольных примерах и помогаю внедрить решение.</dd></div></dl>
+<p  data-en="Working languages include Russian and English (B1).">Языки общения — русский и английский (B1).</p>
+</div>
+<div>
+<h3  data-en="Experience">Опыт работы</h3>
+<dl class="history"><div><dt><span>ROUST</span><span class="time" data-en="Oct 2026 – present">окт. 2026 — сейчас</span></dt><dd><span  data-en="Lead Demand Modeling and Forecasting Manager">Ведущий менеджер по моделированию и прогнозированию спроса</span><span  data-en="I work on product master data, price elasticity models and retail data pipelines.">Работаю с товарными справочниками, моделями ценовой эластичности и загрузкой данных торговых сетей.</span></dd></div><div><dt><span>OBI</span><span class="time" data-en="Oct 2025 – Oct 2026">окт. 2025 — окт. 2026</span></dt><dd><span  data-en="Market and Category Analyst">Специалист по анализу рынка и товарным категориям</span><span  data-en="I automated recurring category reports and analyzed sales, stock, margins and inventory turnover.">Автоматизировал регулярные отчёты по категориям. Анализировал продажи, остатки, маржинальность и оборачиваемость.</span></dd></div><div><dt><span>OMI Russia</span><span class="time" data-en="May 2023 – Apr 2025">май 2023 — апр. 2025</span></dt><dd><span  data-en="Lead Data Processing Specialist">Ведущий специалист по обработке данных</span><span  data-en="I processed quantitative surveys in SPSS, checked routing, calibrated weights and prepared statistical tables.">Обрабатывал количественные исследования в SPSS. Проверял анкеты, калибровал веса и готовил статистические таблицы.</span></dd></div></dl>
+<h3 class="study" data-en="Education">Образование</h3>
+<dl class="degree">
+<div><dt><span  data-en="Lomonosov Moscow State University">МГУ имени М. В. Ломоносова</span></dt>
+<dd  data-en="2026–2028 · Faculty of Economics. Master’s program in Financial Analytics, in progress.">2026–2028 · Экономический факультет. Учусь в магистратуре по направлению «Финансовая аналитика».</dd>
+<dd  data-en="2022 · Faculty of Sociology, bachelor’s degree.">2022 · Социологический факультет, бакалавриат.</dd></div></dl>
+</div></div></section>
+<section class="reach" id="contact" aria-labelledby="contact-title">
+<div class="wrap contactgrid">
+<div>
+<div class="eyebrow" data-en="Contact">Контакты</div>
+<h2 id="contact-title" data-en="Have a project in mind?">Обсудим задачу?</h2>
+<p  data-en="Tell me what you currently do by hand, how often you do it and what you want to get back. A general description is enough to start.">Расскажите, что сейчас делаете вручную, как часто повторяется задача и какой результат нужен. Для первого разговора достаточно общего описания.</p>
+</div>
+<div class="contact-note">
+<p  data-en="GitHub Issues are public. Please leave out contact details, personal information and client data. Do not attach work files.">Обсуждения в GitHub Issues публичны. Не указывайте контакты, персональные данные и сведения о клиентах. Не прикладывайте рабочие файлы.</p>
+<div class="hero-actions"><a href="https://freelance.ru/vasilygaraja" class="action" data-en="Contact on Freelance.ru">Написать на Freelance.ru</a><a href="https://github.com/v-garaja/Vasily-garaja/issues" class="textlink" data-en="Open GitHub Issues">Открыть GitHub Issues</a><a href="https://github.com/v-garaja" class="textlink" data-en="GitHub profile">Профиль GitHub</a></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="wrap footrow">
+<p>Vasily Garaja · Data Analyst &amp; Business Automation Specialist</p>
+<a href="#top" class="" data-en="Back to top">В начало</a>
+</footer><script>(() => {
+  const all = selector => [...document.querySelectorAll(selector)];
+  const one = selector => document.querySelector(selector);
+  const plot = one('.plot'), nav = one('#nav'), menu = one('.menu');
+  const translations = all('[data-en]').map(element => [element,element.textContent,element.dataset.en]);
+  const labels = all('[data-label]').map(element => [element,element.getAttribute('aria-label'),element.dataset.label]);
+  const description = one('meta[name=description]');
+  const defaultDescription = description.content;
+  const defaultTitle = document.title;
+  let lang = 'ru';
+  const narrative = {
+    ru: {
+      before: 'До переноса визитов у трёх маршрутов избыток работы, у трёх есть свободное время. Цель для каждого — 360 минут с допуском 10%.',
+      after: 'После двух переносов все 20 визитов сохранены. R7 и R8 требуют проверки из-за закреплённого визита.'
+    },
+    en: {
+      before: 'Three routes are overloaded and three have spare capacity. The target is 360 minutes per route, with a 10% tolerance.',
+      after: 'Two moves preserve all 20 visits. R7 and R8 still need review because one visit is locked.'
+    }
+  };
+  function updateChart(mode) {
+    plot.dataset.state = mode;
+    let count = 0;
+    all('.col').forEach(column => {
+      const minutes = Number(column.dataset[mode]);
+      const inRange = minutes >= 324 && minutes <= 396;
+      if (inRange) count++;
+      column.classList.toggle('out', !inRange);
+      column.querySelector('.value').textContent = minutes;
+      const label = column.querySelector('.route').textContent;
+      const description = lang === 'ru' ? ' мин, ' + (inRange ? 'в норме' : 'вне диапазона') :
+          ' min, ' + (inRange ? 'in range' : 'outside range');
+      column.setAttribute('role','img');
+      column.setAttribute('aria-label', label + ' · ' + minutes + description);
+    });
+    one('#score').textContent = count + (lang === 'ru' ? ' из 8' : ' of 8');
+    one('#explain').textContent = narrative[lang][mode];
+    all('[data-mode]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.mode === mode)));
+  }
+  function changeLanguage(next, persist) {
+    lang = next === 'en' ? 'en' : 'ru';
+    const english = lang === 'en';
+    document.documentElement.lang = lang;
+    document.title = english ? 'Vasily Garaja · Data Analytics & Business Automation' : defaultTitle;
+    description.content = english ? 'Data analyst working with reporting automation, retail data, Power BI, Python and SPSS survey processing.' : defaultDescription;
+    translations.forEach(([element,ru,en]) => element.textContent = english ? en : ru);
+    labels.forEach(([element,ru,en]) => element.setAttribute('aria-label',english ? en : ru));
+    all('[data-lang]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.lang === lang)));
+    updateChart(plot.dataset.state);
+    if (persist) {
+      const url = new URL(location.href);
+      url.searchParams.set('lang',lang);
+      try {history.replaceState(null,'',url.href)} catch { /* Local previews may block URL updates. */ }
+    }
+  }
+  function toggleMenu(open) {
+    menu.setAttribute('aria-expanded',String(open));
+    nav.classList.toggle('open',open);
+  }
+  menu.addEventListener('click',() => toggleMenu(menu.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('click',event => {
+    if (!menu.contains(event.target) && !event.target.closest('.languages')) toggleMenu(false);
+  });
+  document.addEventListener('keydown',event => {
+    if (event.key === 'Escape' && nav.classList.contains('open')) {
+      toggleMenu(false);
+      menu.focus();
+    }
+  });
+  all('[data-lang]').forEach(button => button.addEventListener('click',() => changeLanguage(button.dataset.lang,true)));
+  all('[data-mode]').forEach(button => button.addEventListener('click',() => updateChart(button.dataset.mode)));
+  changeLanguage(new URL(location.href).searchParams.get('lang'),false);
+})();</script>
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 **Data Analyst · Business Process Automation · BI · Survey Data Processing**
 
-[English](#english) | [Русский](#русский)
+[English](#english) · [Русский](#русский) · [Freelance.ru](https://freelance.ru/vasilygaraja)
 
 ## English
 
@@ -45,7 +45,7 @@ Start with the business case or run the corresponding Python project. All data b
 
 **Applied project stack:** Python, pandas, NumPy, openpyxl, SQL Server, PostgreSQL, Power Query, Power BI, VBA, Google Apps Script, REST APIs and Git. I use AI-assisted development for implementation, debugging and documentation, combined with business requirements, testing and human validation.
 
-**Education:** Lomonosov Moscow State University — MSc program in Financial Analytics (2026–2028, in progress). Bachelor's degree in Sociology (2022).
+**Education** Lomonosov Moscow State University — MSc program in Financial Analytics (2026–2028, in progress). Bachelor's degree in Sociology (2022).
 
 ## Русский
 
@@ -86,8 +86,8 @@ Start with the business case or run the corresponding Python project. All data b
 
 **Прикладной стек:** Python, pandas, NumPy, openpyxl, MS SQL Server, PostgreSQL, Power Query, Power BI, VBA, Google Apps Script, REST API, Git. При разработке использую ИИ-инструменты, формализацию бизнес-требований, тестирование и экспертную проверку.
 
-**Образование:** МГУ имени М. В. Ломоносова, магистратура «Финансовая аналитика» (2026–2028, в процессе). Бакалавриат «Социология» (2022).
+**Образование** МГУ имени М. В. Ломоносова, магистратура «Финансовая аналитика» (2026–2028, в процессе). Бакалавриат «Социология» (2022).
 
 ---
 
-Portfolio notes / Примечания: case studies are anonymized summaries. Client and employer source code, raw datasets, internal documentation and credentials are not published. The example metrics describe synthetic runs only. / Кейсы обезличены. Исходный код заказчиков и работодателей, исходные данные, внутренние документы и учётные данные не публикуются. В открытых примерах опубликованы только результаты на синтетических данных.
+Case studies are anonymized summaries. Client and employer source code, raw datasets, internal documentation and credentials are not published. The example metrics describe synthetic runs only. / Кейсы обезличены. Исходный код заказчиков и работодателей, исходные данные, внутренние документы и учётные данные не публикуются. В открытых примерах опубликованы только результаты на синтетических данных.
