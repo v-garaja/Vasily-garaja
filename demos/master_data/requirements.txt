@@ -1,0 +1,1 @@
+# Python 3.11+ and its bundled SQLite with FTS5. No pip dependencies.

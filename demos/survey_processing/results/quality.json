@@ -1,0 +1,9 @@
+{
+  "n": 1200,
+  "eligible": 816,
+  "long_rows": 2448,
+  "iterations": 10,
+  "max_margin_gap": 4.3e-11,
+  "weight_sum": 1200.0,
+  "kish_n_eff_full": 951.16
+}

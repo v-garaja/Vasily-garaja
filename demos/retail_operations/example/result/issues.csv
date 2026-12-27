@@ -1,0 +1,8 @@
+file,row,reason
+Amber.csv,9,stale
+Amber.csv,29,stale
+Amber.csv,42,unknown_item
+Birch.csv,2,stale
+Birch.csv,22,stale
+Coral.csv,15,stale
+Coral.csv,35,stale

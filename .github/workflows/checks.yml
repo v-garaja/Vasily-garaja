@@ -1,0 +1,27 @@
+name: Portfolio checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  examples:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        project: [workforce, retail_operations, master_data, survey_processing]
+    defaults:
+      run:
+        working-directory: demos/${{ matrix.project }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest -v
+      - if: matrix.project == 'master_data'
+        run: python demo.py --check
+      - if: matrix.project == 'workforce'
+        run: python planner.py && git diff --exit-code -- results/
+      - if: matrix.project == 'retail_operations'
+        run: python reconcile.py demo run && diff -r example run
+      - if: matrix.project == 'survey_processing'
+        run: python survey.py && git diff --exit-code -- data results

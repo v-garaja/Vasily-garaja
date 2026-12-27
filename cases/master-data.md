@@ -1,5 +1,7 @@
 # Product matching · Сопоставление товаров
 
+[Run the synthetic example · Запустить демо](../demos/master_data/README.md)
+
 ## English
 
 **Project under evaluation.** New products arrive with inconsistent descriptions. The workflow normalizes text, retrieves candidates, and uses model suggestions for classification and enrichment. Reviewers approve decisions before export. Production time savings have yet to be measured.

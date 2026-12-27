@@ -1,5 +1,7 @@
 # Survey processing · Обработка опросов
 
+[Run the synthetic example · Запустить демо](../demos/survey_processing/README.md)
+
 ## English
 
 **Professional experience.** In IBM SPSS Statistics I restructure questionnaires with VARSTOCASES, implement routing and subgroup bases, calibrate weights by iterative proportional fitting, and prepare statistical tables and significance checks. Multiple-choice percentages require a clear respondent base.

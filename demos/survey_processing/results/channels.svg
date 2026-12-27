@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320">
+<title>Channel mentions among visitors, percent. Synthetic.</title>
+<rect width="760" height="320" fill="#f3f6f7"/>
+<g font-family="Arial,sans-serif" fill="#122d42" font-size="16">
+<text x="24" y="34" font-size="21">How visitors found us · synthetic multiple choice</text>
+<text x="24" y="65" fill="#456386">Raw %</text><text x="114" y="65" fill="#007267">Weighted %</text>
+<text x="24" y="115">Search</text>
+<rect x="135" y="93" width="316.20" height="17" rx="3" fill="#456386"/>
+<text x="461.20" y="107">63.24%</text>
+<rect x="135" y="116" width="259.95" height="17" rx="3" fill="#007267"/>
+<text x="404.95" y="130">51.99%</text>
+<text x="24" y="189">Store</text>
+<rect x="135" y="167" width="197.90" height="17" rx="3" fill="#456386"/>
+<text x="342.90" y="181">39.58%</text>
+<rect x="135" y="190" width="241.95" height="17" rx="3" fill="#007267"/>
+<text x="386.95" y="204">48.39%</text>
+<text x="24" y="263">Friend</text>
+<rect x="135" y="241" width="164.85" height="17" rx="3" fill="#456386"/>
+<text x="309.85" y="255">32.97%</text>
+<rect x="135" y="264" width="163.90" height="17" rx="3" fill="#007267"/>
+<text x="308.90" y="278">32.78%</text>
+</g></svg>

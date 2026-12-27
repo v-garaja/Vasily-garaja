@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title description">
+  <title id="title">Cycle count results · Итоги инвентаризации</title>
+  <desc id="description">Of 120 synthetic items, 96 were accepted. Six were pending, six were stale, six had conflicting counts, and six exceeded the review threshold.</desc>
+  <rect width="960" height="340" rx="24" fill="#102539"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="44" y="46" font-size="16" letter-spacing="2" fill="#96BBC6">RETAIL OPERATIONS   /   SYNTHETIC DATA</text>
+    <text x="44" y="101" font-size="35" font-weight="650" fill="#fff">120 позиций  /  120 inventory items</text>
+    <g transform="translate(44,131)">
+      <rect width="696" height="50" rx="5" fill="#52D4B4"/>
+      <rect x="699" width="41" height="50" rx="3" fill="#D4DDE6"/>
+      <rect x="743" width="41" height="50" rx="3" fill="#FFBA68"/>
+      <rect x="787" width="41" height="50" rx="3" fill="#FD877E"/>
+      <rect x="831" width="41" height="50" rx="3" fill="#A99DF5"/>
+      <text x="16" y="33" font-size="22" font-weight="700" fill="#112735">96  ·  80%</text>
+    </g>
+    <g font-size="18" fill="#F2F6F9">
+      <circle cx="51" cy="219" r="7" fill="#52D4B4"/><text x="68" y="225">96 принято / accepted</text>
+      <circle cx="51" cy="260" r="7" fill="#D4DDE6"/><text x="68" y="266">6 без ответа / pending</text>
+      <circle cx="51" cy="301" r="7" fill="#FFBA68"/><text x="68" y="307">6 старых версий / stale revisions</text>
+      <circle cx="495" cy="219" r="7" fill="#FD877E"/><text x="512" y="225">6 конфликтов / conflicting counts</text>
+      <circle cx="495" cy="260" r="7" fill="#A99DF5"/><text x="512" y="266">6 вне допуска / above tolerance</text>
+      <text x="488" y="307" font-size="16" fill="#AFC6D2">24 остатка сохранены / 24 baseline values kept</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+route,before,after,review
+R1,480,360,False
+R2,240,360,False
+R3,390,390,False
+R4,330,330,False
+R5,450,360,False
+R6,270,360,False
+R7,420,420,True
+R8,300,300,True

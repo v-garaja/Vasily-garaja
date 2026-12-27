@@ -1,0 +1,7 @@
+{
+  "target": 360,
+  "total_minutes": 2880,
+  "moves": 2,
+  "within_before": 2,
+  "within_after": 6
+}

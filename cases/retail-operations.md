@@ -1,5 +1,7 @@
 # Retail operations · Сбор и проверка правок
 
+[Run the synthetic example · Запустить демо](../demos/retail_operations/README.md)
+
 ## English
 
 **Client-tested project.** A central team prepared visit plans in spreadsheets, distributed them and received corrected versions. My work covered splitting the plan, validating edits, consolidating responses and flagging exceptions. The workflow used Python, Excel, VBA and Google Apps Script. Files still needed to be collected, and some adjustments required a person.

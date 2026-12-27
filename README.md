@@ -1,4 +1,4 @@
-# Vasily Garaja | Data Analytics & Business Automation
+# Vasily Garaja | Data Analyst & Business Automation Specialist
 
 **Data Analyst · Business Process Automation · BI · Survey Data Processing**
 
@@ -9,6 +9,17 @@
 I help businesses reduce repetitive manual work, improve data quality and build reproducible analytical workflows. My background spans market research, retail and FMCG, with more than three years of professional experience.
 
 I am available for remote project-based work and part-time engagements (up to 20 hours per week, calls by arrangement).
+
+### Guided examples
+
+Start with the business case or run the corresponding Python project. All data below is synthetic. Each example includes source, test fixtures and recorded results.
+
+| Example | What to check | Code and instructions |
+| --- | --- | --- |
+| Route workload | Two moves, all 2,880 minutes preserved | [Planner](demos/workforce/README.en.md) |
+| Inventory returns | 96 counts accepted, 24 original values retained | [Reconciliation](demos/retail_operations/README.md#english) |
+| Product matching | 7,957 of 8,182 known items found in the top three | [Candidate search](demos/master_data/README.en.md) |
+| Survey analysis | 816 visitors, three response options per person | [Weighting](demos/survey_processing/README.en.md) |
 
 ### Selected projects
 
@@ -34,13 +45,24 @@ I am available for remote project-based work and part-time engagements (up to 20
 
 **Applied project stack:** Python, pandas, NumPy, openpyxl, SQL Server, PostgreSQL, Power Query, Power BI, VBA, Google Apps Script, REST APIs and Git. I use AI-assisted development for implementation, debugging and documentation, combined with business requirements, testing and human validation.
 
-**Education:** Lomonosov Moscow State University — MSc program in Financial Analytics (2026–2028, in progress); bachelor's degree in Sociology (2022).
+**Education:** Lomonosov Moscow State University — MSc program in Financial Analytics (2026–2028, in progress). Bachelor's degree in Sociology (2022).
 
 ## Русский
 
 Аналитик данных и специалист по автоматизации бизнес-процессов. Более трёх лет профессионального опыта в маркетинговых исследованиях, розничной торговле и FMCG.
 
-Помогаю автоматизировать ручные операции, повышать качество данных и создавать воспроизводимые аналитические процессы. Рассматриваю удалённые проекты и частичную занятость до 20 часов в неделю; созвоны по договорённости.
+Помогаю автоматизировать ручные операции, повышать качество данных и создавать воспроизводимые аналитические процессы. Рассматриваю удалённые проекты и частичную занятость до 20 часов в неделю. Созвоны по договорённости.
+
+### Примеры с кодом
+
+Чтобы проверить подход, можно запустить любой из четырёх проектов на Python. Все числа в таблице получены на искусственных данных. В каждом каталоге есть входные файлы, результаты и тесты.
+
+| Пример | Что проверить | Код и запуск |
+| --- | --- | --- |
+| Загрузка команды | Два переноса, все 2 880 минут сохранены | [Планирование](demos/workforce/) |
+| Сбор правок | Принято 96 пересчётов, сохранено 24 исходных значения | [Сверка](demos/retail_operations/) |
+| Товарный справочник | 7 957 из 8 182 известных пар в первой тройке | [Поиск кандидатов](demos/master_data/) |
+| Анализ опросов | 816 посетителей, по три варианта ответа | [Взвешивание](demos/survey_processing/) |
 
 ### Избранные проекты
 
@@ -64,8 +86,8 @@ I am available for remote project-based work and part-time engagements (up to 20
 
 **Прикладной стек:** Python, pandas, NumPy, openpyxl, MS SQL Server, PostgreSQL, Power Query, Power BI, VBA, Google Apps Script, REST API, Git. При разработке использую ИИ-инструменты, формализацию бизнес-требований, тестирование и экспертную проверку.
 
-**Образование:** МГУ имени М. В. Ломоносова, магистратура «Финансовая аналитика» (2026–2028, в процессе); бакалавриат «Социология» (2022).
+**Образование:** МГУ имени М. В. Ломоносова, магистратура «Финансовая аналитика» (2026–2028, в процессе). Бакалавриат «Социология» (2022).
 
 ---
 
-Portfolio notes / Примечания: case studies are anonymized summaries. Client and employer source code, raw datasets, internal documentation and credentials are not published. Saved calculation outputs, estimates and independent demonstration tests are distinguished. / Кейсы обезличены. Исходный код заказчиков и работодателей, исходные данные, внутренние документы и учётные данные не публикуются. Расчётные результаты, прогнозные оценки и демонстрационные испытания разграничиваются.
+Portfolio notes / Примечания: case studies are anonymized summaries. Client and employer source code, raw datasets, internal documentation and credentials are not published. The example metrics describe synthetic runs only. / Кейсы обезличены. Исходный код заказчиков и работодателей, исходные данные, внутренние документы и учётные данные не публикуются. В открытых примерах опубликованы только результаты на синтетических данных.

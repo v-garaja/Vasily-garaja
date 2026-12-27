@@ -1,0 +1,16 @@
+{
+  "rows": 10000,
+  "known": 8182,
+  "automatic": 4522,
+  "correct": 4522,
+  "wrong": 0,
+  "reviews": 5478,
+  "in_top3": 7957,
+  "precision": 1.0,
+  "recall": 0.552677,
+  "f1": 0.711902,
+  "top3": 0.972501,
+  "review_share": 0.5478,
+  "correct_share": 0.4522,
+  "false_link_share": 0.0
+}

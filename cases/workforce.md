@@ -1,5 +1,7 @@
 # Retail workforce planning · Загрузка выездных команд
 
+[Run the synthetic example · Запустить демо](../demos/workforce/README.md)
+
 [English](#english) · [Русский](#русский)
 
 ## English

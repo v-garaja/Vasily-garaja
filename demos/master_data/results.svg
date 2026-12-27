@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="418" viewBox="0 0 1000 418" role="img" aria-labelledby="title description">
+  <title id="title">Решения по 10 000 синтетических строк / Decisions on 10,000 synthetic rows</title>
+  <desc id="description">4522 automatic links, 5478 reviews. The correct product ranks among the top three for 7957 of 8182 known items.</desc>
+  <rect width="1000" height="418" rx="18" fill="#102336"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="44" y="46" fill="#B4CBDE" font-size="16" letter-spacing="2">01    /    SYNTHETIC CATALOGUE     •     УЧЕБНЫЙ СПРАВОЧНИК</text>
+    <text x="44" y="95" fill="#FFFFFF" font-size="31" font-weight="600">10 000 строк поставщика / Supplier rows</text>
+    <rect x="44" y="134" width="912" height="34" rx="6" fill="#76AAFF"/>
+    <path d="M50 134H456.41V168H50Q44 168 44 162V140Q44 134 50 134" fill="#55DFBE"/>
+    <g font-size="25" font-weight="600"><text x="44" y="207" fill="#55DFBE">4 522   •   45.22%</text><text x="492" y="207" fill="#8DB9FF">5 478   •   54.78%</text></g>
+    <g fill="#D1DDEA" font-size="19"><text x="44" y="235">Автосвязи / Automatic links</text><text x="492" y="235">На проверку / Human review</text></g>
+    <path d="M44 266H956" stroke="#385066"/>
+    <text x="44" y="318" font-size="31" font-weight="600" fill="#F8CC86">97.25%   top 3</text>
+    <text x="310" y="315" font-size="19" fill="#FFFFFF">Верная пара среди трёх / Correct product in shortlist</text>
+    <text x="44" y="369" font-size="18" fill="#CBD9E7">7 957 / 8 182 с известной парой • Rows with a known match, including automatic links</text>
+  </g>
+</svg>
