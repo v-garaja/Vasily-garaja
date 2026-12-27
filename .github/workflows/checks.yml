@@ -18,10 +18,15 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest -v
       - if: matrix.project == 'master_data'
-        run: python demo.py --check
+        run: python demo.py --check && python review_window.py --check
       - if: matrix.project == 'workforce'
-        run: python planner.py && git diff --exit-code -- results/
+        run: python planner.py && python visit_plan.py && git diff --exit-code -- results/
       - if: matrix.project == 'retail_operations'
-        run: python reconcile.py demo run && diff -r example run
+        run: |
+          python reconcile.py demo run
+          diff -r example run
+          python visit_lists.py demo visit_run
+          diff -r visits/output visit_run
+          node test_visit_review.cjs
       - if: matrix.project == 'survey_processing'
         run: python survey.py && git diff --exit-code -- data results

@@ -1,5 +1,13 @@
 # Product matching with a review queue
 
+## Which items are new?
+
+[Observation history](examples/window_input.json) · [Review queue](examples/window_output.json) · [Python](review_window.py)
+
+Run `python review_window.py --check`. Two of five active items are new, two have an earlier observation, and one needs review because February is missing. An empty month differs from a missing file. The code checks that the applied period matches the requested one, considers earlier observations and avoids declaring an item new when the archive starts too late. All examples are fictional.
+
+## Matching products
+
 [Русская версия](README.md) · [Decision sample](examples/decisions.json) · [Metrics](examples/metrics.json)
 
 A supplier writes “B5 ember PAD VEXLUNE” for an item listed as “Vexlune pad ember B5”. The word order is easy to resolve. If two catalogue items have the same title, selecting the first result may distort the report. This example separates these situations and measures the workload left for a reviewer.
@@ -23,7 +31,7 @@ python demo.py --check
 python demo.py
 ```
 
-The commands run 11 tests, check the reference snapshots and regenerate the four files under `examples`. These include a [catalogue](examples/catalogue.json), [22 sample rows](examples/sample.json), decisions and metrics. The full 10,000-row feed is streamed. To inspect a review, run this Python example.
+The commands run 21 tests including 10 period checks, check the reference snapshots and regenerate the four matching files under `examples`. These include a [catalogue](examples/catalogue.json), [22 sample rows](examples/sample.json), decisions and metrics. The full 10,000-row feed is streamed. To inspect a review, run this Python example.
 
 ```python
 from contextlib import closing
@@ -39,7 +47,7 @@ with closing(Catalogue(reference())) as db:
 
 ## Results and limitations
 
-All 11 tests passed on Python 3.12.16 with SQLite 3.55.0. Python 3.15.2 produced the same metrics. Of 10,000 rows, 8,182 have a known match. All 4,522 automatic links were correct in this exercise. Another 5,478 rows went to review, including 1,818 with no matching catalogue item.
+All 11 original matching tests passed on Python 3.12.16 with SQLite 3.55.0. Python 3.15.2 produced the same metrics. Of 10,000 rows, 8,182 have a known match. All 4,522 automatic links were correct in this exercise. Another 5,478 rows went to review, including 1,818 with no matching catalogue item.
 
 | Metric | Calculation | Value |
 |---|---|---:|

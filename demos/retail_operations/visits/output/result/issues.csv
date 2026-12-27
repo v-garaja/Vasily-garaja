@@ -1,0 +1,5 @@
+file,record,site,reason
+Blue.csv,5,P003,stale
+Blue.csv,8,P007,wrong_team
+Gold.csv,5,P008,invalid_date
+Gold.csv,7,,unknown_site

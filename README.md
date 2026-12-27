@@ -1,8 +1,21 @@
-# Vasily Garaja | Data Analyst & Business Automation Specialist
+# Vasily Garaja · Василий Гараджа
 
-**Data Analyst · Business Process Automation · BI · Survey Data Processing**
+**Data Analyst & Business Automation Specialist** · Python, SQL, BI, SPSS
 
-[English](#english) · [Русский](#русский) · [Freelance.ru](https://freelance.ru/vasilygaraja)
+[Русский](#русский) · [English](#english) · [Freelance.ru](https://freelance.ru/vasilygaraja)
+
+## Данные и результаты · Data and results
+
+Аналитика розничной торговли, автоматизация отчётности и обработка опросов. Откройте исходную таблицу и результат прямо в GitHub, чтобы оценить решение без установки Python. Все примеры и показатели ниже получены на вымышленных данных.
+
+Four independent examples with synthetic data. Compare inputs with results in your browser or follow the project links to run the tests.
+
+| Задача · Project | Данные · Input | Результат · Output |
+| --- | --- | --- |
+| [Сопоставление товаров · Product matching](demos/master_data/) | [Новые позиции](demos/master_data/examples/sample.json) · [Каталог](demos/master_data/examples/catalogue.json) | [Решения](demos/master_data/examples/decisions.json) · [Проверка периода](demos/master_data/examples/window_output.json) |
+| [Адресные программы · Visit lists](demos/retail_operations/) | [План](demos/retail_operations/visits/plan.csv) · [Правки](demos/retail_operations/visits/replies/) | [Сводная таблица](demos/retail_operations/visits/output/result/plan.csv) · [Ошибки](demos/retail_operations/visits/output/result/issues.csv) |
+| [Загрузка мерчендайзеров · Workload](demos/workforce/) | [График и ограничения](demos/workforce/sample/plan.csv) | [Частота и длительность до и после](demos/workforce/results/plan.csv) |
+| [Обработка опросов · Surveys](demos/survey_processing/) | [Анкеты](demos/survey_processing/data/sample.csv) | [Таблица с весами](demos/survey_processing/results/channels.csv) · [График](demos/survey_processing/results/channels.svg) |
 
 ## English
 
@@ -27,7 +40,7 @@ Start with the business case or run the corresponding Python project. All data b
 | --- | --- | --- |
 | [Retail workforce optimization](cases/workforce.md) | Workload balancing under operational constraints | Client-tested |
 | [Retail operations automation](cases/retail-operations.md) | Excel and Google Sheets workflows, validation and consolidation | Client-tested |
-| [AI-assisted master data management](cases/master-data.md) | Product matching, classification and human review | In development / evaluation |
+| [AI-assisted master data management](cases/master-data.md) | Product matching, classification and human review | Operational workflow · ongoing improvements |
 | [Complex survey data processing](cases/survey-data.md) | SPSS data reshaping, sample calibration and statistical tabulation | Professional experience |
 
 ### Services
@@ -55,7 +68,7 @@ Start with the business case or run the corresponding Python project. All data b
 
 ### Примеры с кодом
 
-Чтобы проверить подход, можно запустить любой из четырёх проектов на Python. Все числа в таблице получены на искусственных данных. В каждом каталоге есть входные файлы, результаты и тесты.
+Чтобы проверить подход, можно запустить любой из четырёх проектов на Python. В таблице приведены дополнительные примеры на искусственных данных. В каждом каталоге есть входные файлы, результаты и тесты.
 
 | Пример | Что проверить | Код и запуск |
 | --- | --- | --- |
@@ -70,7 +83,7 @@ Start with the business case or run the corresponding Python project. All data b
 | --- | --- | --- |
 | [Оптимизация загрузки персонала](cases/workforce.md) | Балансировка нагрузки с учётом бизнес-ограничений | Протестирован заказчиком |
 | [Автоматизация адресных программ](cases/retail-operations.md) | Разделение, проверка и консолидация файлов | Протестирован заказчиком |
-| [Интеллектуальная обработка мастер-данных](cases/master-data.md) | Сопоставление товаров, классификация и экспертная проверка | Разработка и оценка |
+| [Интеллектуальная обработка мастер-данных](cases/master-data.md) | Сопоставление товаров, классификация и экспертная проверка | Регулярная обработка и развитие |
 | [Обработка сложных опросов](cases/survey-data.md) | Реструктуризация данных, взвешивание и статистические таблицы | Профессиональный опыт |
 
 ### Услуги

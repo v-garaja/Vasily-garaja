@@ -1,5 +1,13 @@
 # Field team scheduling
 
+## Visit counts and visit length on fixed routes
+
+[Input](sample/plan.csv) · [Before and after](results/plan.csv) · [Python](visit_plan.py)
+
+Run `python visit_plan.py`. Nine fictional sites have fixed routes, with separate visit count and duration limits. Dynamic programming maximises scheduled minutes up to each budget and favours fewer changes on ties. Three changes bring routes A, B and C to target. Route D needs at least 225 minutes with only 200 available. It keeps its original schedule for review. The small discrete example excludes travel and time windows. Its rules are independent of any client implementation.
+
+## Alternative scenario · reassigning visits
+
 [Русский](README.md) · [Input](sample/visits.csv) · [Assignments](results/assignments.csv) · [Route checks](results/routes.csv)
 
 A field manager needs to balance a shift while keeping every store visit. The fictional schedule contains **20 visits across eight routes**. Each visit has a duration, a list of eligible routes and a lock flag. The target is 360 minutes per route, with a tolerance of 10%.
@@ -50,4 +58,4 @@ This deterministic single-pass heuristic cannot guarantee a global optimum. It o
 
 ## Verification
 
-**11 of 11 tests passed locally**. They cover time and visit conservation, permissions, locks, both inclusive boundaries, invalid input, order independence, tie-breaking and agreement with the committed output files. [Benchmark notes](BENCHMARK.md) cover up to 100,000 visits. The [GitHub Actions workflow](.github/workflows/test.yml) checks the tests and regenerated files on pushes and pull requests.
+**21 of 21 tests passed locally**. They cover time and visit conservation, permissions, locks, both inclusive boundaries, invalid input, order independence, tie-breaking and agreement with the committed output files. [Benchmark notes](BENCHMARK.md) cover up to 100,000 visits. The [GitHub Actions workflow](.github/workflows/test.yml) checks the tests and regenerated files on pushes and pull requests.

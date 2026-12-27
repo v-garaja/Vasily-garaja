@@ -1,0 +1,10 @@
+route,site,required,locked,visits_before,visits_after,minutes_before,minutes_after,delta_minutes,route_before,route_after,route_budget,status
+A,K01,1,1,2,2,60,60,0,240,300,300,on_target
+A,K02,0,0,1,2,60,60,60,240,300,300,on_target
+A,K03,1,0,1,1,60,60,0,240,300,300,on_target
+B,K04,1,0,3,3,60,50,-30,270,240,240,on_target
+B,K05,1,1,2,2,45,45,0,270,240,240,on_target
+C,K06,1,0,2,2,75,75,0,240,195,195,on_target
+C,K07,1,0,2,1,45,45,-45,240,195,195,on_target
+D,K08,1,1,2,2,90,90,0,225,225,200,infeasible_keep_original
+D,K09,1,0,1,1,45,45,0,225,225,200,infeasible_keep_original

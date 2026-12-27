@@ -1,4 +1,31 @@
-# Инвентаризация по зонам · Retail cycle counts
+# Адресные программы и проверка правок · Visit list reconciliation
+
+[English](#english) · [Исходный план](visits/plan.csv) · [Ответы](visits/replies/) · [Итог](visits/output/result/plan.csv) · [Код Python](visit_lists.py) · [Google Apps Script](visit_review.gs)
+
+Координатор распределяет десять вымышленных точек между двумя командами. Из 13 строк ответов нужно собрать один план, сохранив все точки и исключив спорные изменения.
+
+| Что произошло | Что попало в итог |
+| --- | --- |
+| Команда прислала две разные даты для P002 | Обе даты видны в [журнале конфликтов](visits/output/result/conflicts.csv). Исходная дата сохранена |
+| Повтор одной заявки по P006 | Дата изменилась один раз |
+| Ошибка версии, команды или календарной даты | Изменение заблокировано, причина указана в [журнале](visits/output/result/issues.csv) |
+| Неизвестный код | Ошибка отмечена отдельно, лишняя точка не создана |
+
+В итоговом плане три даты изменились, одна подтверждена без изменений, для двух нет ответа, одна спорная и три заблокированы. Порядок и все десять исходных кодов сохранены.
+
+```bash
+python visit_lists.py demo visit_run
+python -m unittest -v
+node test_visit_review.cjs
+```
+
+Первая команда создаёт новую папку с формами и результатами. Для отдельных шагов используйте `python visit_lists.py split visits/plan.csv new_forms` и `python visit_lists.py merge visits/plan.csv visits/replies new_result`. Повторный запуск требует нового имени папки.
+
+Для предварительной проверки в Google Таблицах добавьте [функцию](visit_review.gs) в Apps Script и вызовите `=VISIT_REVIEW(Plan!A2:D11;Blue!A2:D8;"Blue")`. Передавайте данные без заголовков, даты — текстом в формате YYYY-MM-DD. Функция проверяет строки, а конфликты между ответами обрабатывает Python. Проверены 22 теста Python по двум примерам и 4 проверки JavaScript в Node.js. Развёртывание в Google не проверялось.
+
+Учебный пример использует одну дату на точку, CSV в UTF-8 и две команды. Имя файла не подтверждает личность отправителя. Нет синхронизации с облаком или проверки производственного календаря.
+
+## Дополнительный пример · инвентаризация по зонам
 
 [English](#english) · [Пример итогового реестра](example/result/ledger.csv) · [Проверки и замеры](RESULTS.md)
 
@@ -36,6 +63,16 @@ CSV используют запятую и UTF-8. Сохраните загол�
 **Ограничения.** Имя файла обозначает зону и не удостоверяет личность отправителя. Оператор отвечает за версии и права доступа. Стоимость товара, движения за период пересчёта и корректировки в учётной системе не моделируются. Данные и ответы обрабатываются в памяти. Результат пригоден для проверки процесса на примерах, любые реальные списания требуют отдельного согласования.
 
 ## English
+
+### Visit lists
+
+[Source](visits/plan.csv) · [Replies](visits/replies/) · [Result](visits/output/result/plan.csv) · [Issues](visits/output/result/issues.csv)
+
+Two teams submit 13 rows for ten fictional sites. Three dates change, one is confirmed, two remain pending, one conflicts and three are blocked. A new ID is logged and excluded. Original dates are kept when edits cannot be trusted. The Python script checks all replies together. Run the three commands at the top in this directory, using a fresh output folder.
+
+The optional [Apps Script](visit_review.gs) previews individual rows with `=VISIT_REVIEW(Plan!A2:D11,Blue!A2:D8,"Blue")`. Use plain text ISO dates without headers. Four Node.js checks passed locally. No Google account or live deployment was used. This example handles two teams and one date per site. It does not authenticate senders or sync cloud files.
+
+### Inventory counts
 
 Three teams count stock independently. A supervisor needs one row per item, a traceable decision for every exception and a list of items to recount. This offline example uses fictional data and illustrative rules.
 
